@@ -1,0 +1,620 @@
+data_center,date,power_mw,it_power_mw,h100e,water_mgd,capex_busd,status,owner,country,Current power (MW),Current H100 equivalents
+AWS Berwick,2021-07-01,0.0,0.0,0.0,0.0,0.0,observed,Amazon,United States,108.0,81354.21930267812
+AWS Berwick,2023-01-17,0.0,0.0,0.0,0.0,0.0,observed,Amazon,United States,108.0,81354.21930267812
+AWS Berwick,2024-03-04,0.0,0.0,0.0,0.0,0.0,observed,Amazon,United States,108.0,81354.21930267812
+AWS Berwick,2024-06-01,0.0,0.0,0.0,0.0,0.0,observed,Amazon,United States,108.0,81354.21930267812
+AWS Berwick,2025-09-09,66.0,47.0,35320.86912582112,0.0,1.7804540000000002,observed,Amazon,United States,108.0,81354.21930267812
+AWS Berwick,2026-01-07,102.0,77.0,58110.15664477008,0.06,2.916914,observed,Amazon,United States,108.0,81354.21930267812
+AWS Berwick,2026-03-12,102.0,77.0,58110.15664477008,0.129,2.916914,observed,Amazon,United States,108.0,81354.21930267812
+AWS Berwick,2026-05-05,102.0,77.0,58110.15664477008,0.129,2.916914,observed,Amazon,United States,108.0,81354.21930267812
+AWS Berwick,2026-08-01,139.0,108.0,81354.21930267812,0.129,4.091256,observed,Amazon,United States,108.0,81354.21930267812
+AWS Berwick,2027-08-01,212.0,169.0,145022.73875694795,0.129,6.402058,planned,Amazon,United States,108.0,81354.21930267812
+AWS New Albany,2022-06-01,0.0,0.0,0.0,,0.0,observed,Amazon,United States,213.0,201111.6725619
+AWS New Albany,2024-12-01,136.0,113.0,92470.9449216776,,4.280666,observed,Amazon,United States,213.0,201111.6725619
+AWS New Albany,2026-03-12,255.0,213.0,201111.6725619,,8.068866,observed,Amazon,United States,213.0,201111.6725619
+AWS New Albany,2026-05-18,255.0,213.0,201111.6725619,,8.068866,observed,Amazon,United States,213.0,201111.6725619
+AWS New Albany,2027-07-01,405.0,338.0,351692.77412834764,,12.804116,planned,Amazon,United States,213.0,201111.6725619
+Alibaba Zhangbei,2024-05-01,0.0,0.0,0.0,,0.0,observed,Alibaba,China,169.0,31884.79029813037
+Alibaba Zhangbei,2025-09-17,102.0,85.0,15967.660434562911,,3.21997,observed,Alibaba,China,169.0,31884.79029813037
+Alibaba Zhangbei,2025-12-23,102.0,85.0,15967.660434562911,,3.21997,observed,Alibaba,China,169.0,31884.79029813037
+Alibaba Zhangbei,2026-01-03,203.0,169.0,31884.79029813037,,6.402058,observed,Alibaba,China,169.0,31884.79029813037
+Amazon Madison Mega Site,2023-10-02,0.0,0.0,0.0,,0.0,observed,Amazon,United States,284.0,214348.14354550533
+Amazon Madison Mega Site,2025-03-11,0.0,0.0,0.0,,0.0,observed,Amazon,United States,284.0,214348.14354550533
+Amazon Madison Mega Site,2025-06-23,341.0,284.0,214348.14354550533,,10.758488,observed,Amazon,United States,284.0,214348.14354550533
+Amazon Madison Mega Site,2025-10-04,341.0,284.0,214348.14354550533,,10.758488,observed,Amazon,United States,284.0,214348.14354550533
+Amazon Madison Mega Site,2026-06-04,341.0,284.0,214348.14354550533,,10.758488,observed,Amazon,United States,284.0,214348.14354550533
+Amazon Madison Mega Site,2027-03-01,478.0,284.0,300087.4009637075,,10.758488,planned,Amazon,United States,284.0,214348.14354550533
+Amazon Madison Mega Site,2028-03-15,819.0,683.0,514435.5445092117,,25.873406000000003,planned,Amazon,United States,284.0,214348.14354550533
+Amazon Ridgeland,2024-02-24,0.0,0.0,0.0,,0.0,observed,Amazon,United States,228.0,171298.6356745831
+Amazon Ridgeland,2025-10-04,0.0,0.0,0.0,,0.0,observed,Amazon,United States,228.0,171298.6356745831
+Amazon Ridgeland,2026-05-15,273.0,228.0,171298.6356745831,,8.637096,observed,Amazon,United States,228.0,171298.6356745831
+Amazon Ridgeland,2027-02-09,341.0,284.0,214249.62102071755,,10.758488,planned,Amazon,United States,228.0,171298.6356745831
+Amazon Ridgeland,2028-09-29,1008.0,840.0,788276.907529055,,31.820879999999995,planned,Amazon,United States,228.0,171298.6356745831
+Anthropic Abernathy,2025-12-01,0.0,0.0,0.0,,0.0,observed,AI XPV Platform,United States,0.0,0.0
+Anthropic Abernathy,2026-03-01,0.0,0.0,0.0,,0.0,observed,AI XPV Platform,United States,0.0,0.0
+Anthropic Abernathy,2026-05-13,0.0,0.0,0.0,,0.0,observed,AI XPV Platform,United States,0.0,0.0
+Anthropic Abernathy,2026-12-31,240.0,168.0,234461.84941889843,,6.3641760000000005,planned,AI XPV Platform,United States,0.0,0.0
+Anthropic Barber Lake,2025-09-18,0.0,0.0,0.0,,0.0,observed,Cipher Mining,United States,0.0,0.0
+Anthropic Barber Lake,2025-11-29,0.0,0.0,0.0,,0.0,observed,Cipher Mining,United States,0.0,0.0
+Anthropic Barber Lake,2026-07-30,0.0,0.0,0.0,,0.0,observed,Cipher Mining,United States,0.0,0.0
+Anthropic Barber Lake,2026-12-30,244.0,168.0,234461.84941889843,,6.3641760000000005,planned,Cipher Mining,United States,0.0,0.0
+Anthropic Barber Lake,2027-04-30,300.0,207.0,288529.5603840323,,7.841574,planned,Cipher Mining,United States,0.0,0.0
+Anthropic Lake Mariner,2025-06-11,0.0,0.0,0.0,0.0,0.0,observed,AI XPV Platform,United States,210.0,292829.71197574533
+Anthropic Lake Mariner,2026-03-02,0.0,0.0,0.0,0.0,0.0,observed,AI XPV Platform,United States,210.0,292829.71197574533
+Anthropic Lake Mariner,2026-05-31,49.0,42.0,58564.93178372915,0.0,1.591044,observed,AI XPV Platform,United States,210.0,292829.71197574533
+Anthropic Lake Mariner,2026-07-23,49.0,42.0,58564.93178372915,0.0,1.591044,observed,AI XPV Platform,United States,210.0,292829.71197574533
+Anthropic Lake Mariner,2026-10-31,245.0,210.0,292829.71197574533,0.0,7.955219999999999,observed,AI XPV Platform,United States,210.0,292829.71197574533
+Anthropic Lake Mariner,2027-03-31,441.0,378.0,527084.3860535624,0.0,14.319396,planned,AI XPV Platform,United States,210.0,292829.71197574533
+Anthropic River Bend,2025-09-01,0.0,0.0,0.0,,0.0,observed,AI XPV Platform,United States,0.0,0.0
+Anthropic River Bend,2026-04-01,0.0,0.0,0.0,,0.0,observed,AI XPV Platform,United States,0.0,0.0
+Anthropic River Bend,2026-10-09,0.0,0.0,0.0,,0.0,observed,AI XPV Platform,United States,0.0,0.0
+Anthropic River Bend,2027-09-30,83.0,61.0,85396.6649823143,,2.310802,planned,AI XPV Platform,United States,0.0,0.0
+Anthropic River Bend,2027-12-31,330.0,245.0,341586.6599292572,,9.28109,planned,AI XPV Platform,United States,0.0,0.0
+Anthropic-Amazon New Carlisle,2024-02-09,0.0,0.0,0.0,,0.0,observed,Amazon,United States,1037.0,818428.4992420415
+Anthropic-Amazon New Carlisle,2024-06-10,0.0,0.0,0.0,,0.0,observed,Amazon,United States,1037.0,818428.4992420415
+Anthropic-Amazon New Carlisle,2025-05-10,0.0,0.0,0.0,,0.0,observed,Amazon,United States,1037.0,818428.4992420415
+Anthropic-Amazon New Carlisle,2025-06-23,478.0,398.0,300151.59171298635,,15.077036,observed,Amazon,United States,1037.0,818428.4992420415
+Anthropic-Amazon New Carlisle,2025-09-26,478.0,398.0,300151.59171298635,,15.077036,observed,Amazon,United States,1037.0,818428.4992420415
+Anthropic-Amazon New Carlisle,2025-10-17,478.0,398.0,300151.59171298635,,15.077036,observed,Amazon,United States,1037.0,818428.4992420415
+Anthropic-Amazon New Carlisle,2025-12-23,751.0,626.0,471450.2273875695,,23.714132,observed,Amazon,United States,1037.0,818428.4992420415
+Anthropic-Amazon New Carlisle,2026-02-09,751.0,626.0,471450.2273875695,,23.714132,observed,Amazon,United States,1037.0,818428.4992420415
+Anthropic-Amazon New Carlisle,2026-03-23,1092.0,910.0,685912.076806468,,34.47262,observed,Amazon,United States,1037.0,818428.4992420415
+Anthropic-Amazon New Carlisle,2026-06-03,1092.0,910.0,685912.076806468,,34.47262,observed,Amazon,United States,1037.0,818428.4992420415
+Anthropic-Amazon New Carlisle,2026-10-19,1244.0,1037.0,818428.4992420415,21.0,39.283634,observed,Amazon,United States,1037.0,818428.4992420415
+Anthropic-Amazon New Carlisle,2028-03-17,2310.0,1925.0,1746038.4032339563,,72.92285,planned,Amazon,United States,1037.0,818428.4992420415
+Bridge Data Centres MY06,2021-10-01,0.0,0.0,0.0,,0.0,observed,ByteDance,Malaysia,243.0,221051.54118241536
+Bridge Data Centres MY06,2022-12-31,25.0,19.0,6467.913087417888,,0.719758,observed,ByteDance,Malaysia,243.0,221051.54118241536
+Bridge Data Centres MY06,2023-03-01,25.0,19.0,6467.913087417888,,0.719758,observed,ByteDance,Malaysia,243.0,221051.54118241536
+Bridge Data Centres MY06,2023-05-30,79.0,61.0,20765.386558868115,,2.310802,observed,ByteDance,Malaysia,243.0,221051.54118241536
+Bridge Data Centres MY06,2024-11-05,148.0,114.0,65485.093481556345,,4.318548,observed,ByteDance,Malaysia,243.0,221051.54118241536
+Bridge Data Centres MY06,2025-02-09,148.0,114.0,65485.093481556345,,4.318548,observed,ByteDance,Malaysia,243.0,221051.54118241536
+Bridge Data Centres MY06,2025-05-25,315.0,243.0,221051.54118241536,,9.205326,observed,ByteDance,Malaysia,243.0,221051.54118241536
+Bridge Data Centres MY06,2025-09-23,315.0,243.0,221051.54118241536,,9.205326,observed,ByteDance,Malaysia,243.0,221051.54118241536
+Bridge Data Centres MY06,2026-03-03,315.0,243.0,221051.54118241536,,9.205326,observed,ByteDance,Malaysia,243.0,221051.54118241536
+Bridge Data Centres MY06,2026-09-13,315.0,243.0,221051.54118241536,,9.205326,observed,ByteDance,Malaysia,243.0,221051.54118241536
+China Mobile Horinger,2023-03-01,0.0,0.0,0.0,0.0,0.0,observed,China Mobile,China,72.0,34916.6245578575
+China Mobile Horinger,2024-08-19,0.0,0.0,0.0,0.0,0.0,observed,China Mobile,China,72.0,34916.6245578575
+China Mobile Horinger,2025-02-24,0.0,0.0,0.0,0.0,0.0,observed,China Mobile,China,72.0,34916.6245578575
+China Mobile Horinger,2025-06-11,0.0,0.0,0.0,0.0,0.0,observed,China Mobile,China,72.0,34916.6245578575
+China Mobile Horinger,2025-08-01,0.0,0.0,0.0,0.0,0.0,observed,China Mobile,China,72.0,34916.6245578575
+China Mobile Horinger,2026-03-05,93.8,72.0,34916.6245578575,,2.727504,observed,China Mobile,China,72.0,34916.6245578575
+China Mobile Horinger,2026-06-07,93.8,72.0,34916.6245578575,,2.727504,observed,China Mobile,China,72.0,34916.6245578575
+China Mobile Horinger,2026-08-18,93.8,72.0,34916.6245578575,,2.727504,observed,China Mobile,China,72.0,34916.6245578575
+China Mobile Horinger,2027-01-01,281.0,216.0,82870.1364325417,,8.182512,planned,China Mobile,China,72.0,34916.6245578575
+China Mobile Horinger,2027-04-01,350.0,269.0,100555.83628094998,,10.190258,planned,China Mobile,China,72.0,34916.6245578575
+China Mobile Horinger,2027-07-01,468.3,360.0,130368.8731682668,,13.63752,planned,China Mobile,China,72.0,34916.6245578575
+China Mobile Horinger,2028-01-01,586.5,451.0,160687.21576553816,,17.084782,planned,China Mobile,China,72.0,34916.6245578575
+China Mobile Horinger,2029-07-01,980.7,754.0,283981.80899444164,,28.563028,planned,China Mobile,China,72.0,34916.6245578575
+China Unicom Hohhot,2023-03-30,0.0,0.0,0.0,,0.0,observed,China Unicom,China,105.0,70976.84133400707
+China Unicom Hohhot,2024-07-30,0.0,0.0,0.0,,0.0,observed,China Unicom,China,105.0,70976.84133400707
+China Unicom Hohhot,2024-12-31,6.0,4.0,22378.97928246589,,0.151528,observed,China Unicom,China,105.0,70976.84133400707
+China Unicom Hohhot,2025-08-31,25.0,20.0,29978.77716018191,,0.75764,observed,China Unicom,China,105.0,70976.84133400707
+China Unicom Hohhot,2025-10-06,26.0,21.0,30108.135421930267,,0.7955220000000001,observed,China Unicom,China,105.0,70976.84133400707
+China Unicom Hohhot,2026-07-31,131.0,105.0,70976.84133400707,,3.97761,observed,China Unicom,China,105.0,70976.84133400707
+China Unicom Hohhot,2026-09-18,131.0,105.0,70976.84133400707,,3.97761,observed,China Unicom,China,105.0,70976.84133400707
+China Unicom Hohhot,2026-12-31,184.0,147.0,91411.19403739262,,5.568654,planned,China Unicom,China,105.0,70976.84133400707
+China Unicom Hohhot,2027-08-15,542.0,413.0,143803.18494188983,,15.645266,planned,China Unicom,China,105.0,70976.84133400707
+Colossus 1,2024-04-24,0.0,0.0,0.0,,0.0,observed,SpaceXAI,United States,340.0,275795.85649317835
+Colossus 1,2024-08-11,45.0,35.0,25000.0,,1.32587,observed,SpaceXAI,United States,340.0,275795.85649317835
+Colossus 1,2024-09-02,181.0,139.0,100000.0,,5.265598000000001,observed,SpaceXAI,United States,340.0,275795.85649317835
+Colossus 1,2025-02-17,361.0,278.0,200000.0,,10.531196,observed,SpaceXAI,United States,340.0,275795.85649317835
+Colossus 1,2025-03-06,361.0,278.0,,,10.531196,observed,SpaceXAI,United States,340.0,275795.85649317835
+Colossus 1,2025-07-22,442.0,340.0,275795.85649317835,,12.87988,observed,SpaceXAI,United States,340.0,275795.85649317835
+Colossus 1,2025-09-17,348.0,268.0,209125.31581606876,,10.152376,observed,SpaceXAI,United States,340.0,275795.85649317835
+Colossus 1,2025-10-19,348.0,268.0,209125.31581606876,,10.152376,observed,SpaceXAI,United States,340.0,275795.85649317835
+Colossus 1,2025-11-07,442.0,340.0,275795.85649317835,,12.87988,observed,SpaceXAI,United States,340.0,275795.85649317835
+Colossus 1,2026-02-11,425.0,340.0,275795.85649317835,,12.87988,observed,SpaceXAI,United States,340.0,275795.85649317835
+Colossus 1,2026-05-06,425.0,340.0,275795.85649317835,,12.87988,observed,SpaceXAI,United States,340.0,275795.85649317835
+Colossus 1,2026-06-01,425.0,340.0,275795.85649317835,,12.87988,observed,SpaceXAI,United States,340.0,275795.85649317835
+Colossus 1,2026-06-15,425.0,340.0,275795.85649317835,,12.87988,observed,SpaceXAI,United States,340.0,275795.85649317835
+Colossus 2,2025-02-28,0.0,0.0,0.0,,0.0,observed,SpaceXAI,United States,1246.0,1475492.6730672056
+Colossus 2,2025-09-08,0.0,0.0,0.0,,0.0,observed,SpaceXAI,United States,1246.0,1475492.6730672056
+Colossus 2,2025-10-19,323.0,239.0,277918.1404749874,,9.053798,observed,SpaceXAI,United States,1246.0,1475492.6730672056
+Colossus 2,2026-01-13,323.0,239.0,277918.1404749874,,9.053798,observed,SpaceXAI,United States,1246.0,1475492.6730672056
+Colossus 2,2026-04-06,661.0,490.0,555836.2809499748,,18.56218,observed,SpaceXAI,United States,1246.0,1475492.6730672056
+Colossus 2,2026-06-15,1276.0,946.0,1111672.5618999496,,35.836372,observed,SpaceXAI,United States,1246.0,1475492.6730672056
+Colossus 2,2026-08-20,1276.0,946.0,1111672.5618999496,,35.836372,observed,SpaceXAI,United States,1246.0,1475492.6730672056
+Colossus 2,2026-09-16,1510.0,1119.0,1323900.960080849,,42.389958,observed,SpaceXAI,United States,1246.0,1475492.6730672056
+Colossus 2,2026-10-06,1510.0,1119.0,1323900.960080849,,42.389958,observed,SpaceXAI,United States,1246.0,1475492.6730672056
+Colossus 2,2026-10-28,1680.0,1246.0,1475492.6730672056,,47.200972,observed,SpaceXAI,United States,1246.0,1475492.6730672056
+Colossus 2,2027-02-05,2037.0,1511.0,1798888.3274381,,57.239702,planned,SpaceXAI,United States,1246.0,1475492.6730672056
+Colossus 2,2027-03-05,2395.0,1776.0,2122283.9818089944,,67.27843200000001,planned,SpaceXAI,United States,1246.0,1475492.6730672056
+Core42 Lake Mariner,2024-10-01,0.0,0.0,0.0,0.0,0.0,observed,Core42,United States,58.0,71753.4108135422
+Core42 Lake Mariner,2025-10-01,19.0,16.0,19858.51440121273,0.0,0.606112,observed,Core42,United States,58.0,71753.4108135422
+Core42 Lake Mariner,2026-03-02,19.0,16.0,19858.51440121273,0.0,0.606112,observed,Core42,United States,58.0,71753.4108135422
+Core42 Lake Mariner,2026-03-31,58.0,58.0,71753.4108135422,0.0,2.197156,observed,Core42,United States,58.0,71753.4108135422
+Core42 Lake Mariner,2026-07-23,58.0,58.0,71753.4108135422,0.0,2.197156,observed,Core42,United States,58.0,71753.4108135422
+CoreWeave Chester VA,2023-09-18,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,82.0,88428.49924204143
+CoreWeave Chester VA,2024-01-31,25.0,18.0,14805.45730166751,,0.6818759999999999,observed,CoreWeave,United States,82.0,88428.49924204143
+CoreWeave Chester VA,2024-04-30,38.0,27.0,22081.85952501263,,1.022814,observed,CoreWeave,United States,82.0,88428.49924204143
+CoreWeave Chester VA,2025-01-22,38.0,27.0,22081.85952501263,,1.022814,observed,CoreWeave,United States,82.0,88428.49924204143
+CoreWeave Chester VA,2026-05-20,114.0,82.0,88428.49924204143,,3.106324,observed,CoreWeave,United States,82.0,88428.49924204143
+CoreWeave Chester VA,2027-06-30,197.0,113.0,125821.1217786761,,4.280666,planned,CoreWeave,United States,82.0,88428.49924204143
+CoreWeave Dalton 1 & 2,2024-06-03,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,28.0,32238.504295098533
+CoreWeave Dalton 1 & 2,2025-05-01,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,28.0,32238.504295098533
+CoreWeave Dalton 1 & 2,2025-08-29,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,28.0,32238.504295098533
+CoreWeave Dalton 1 & 2,2026-02-20,40.0,28.0,32238.504295098533,,1.060696,observed,CoreWeave,United States,28.0,32238.504295098533
+CoreWeave Denton TX,2024-11-01,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,262.0,252652.85497726125
+CoreWeave Denton TX,2025-05-31,11.0,8.0,7781.707933299646,,0.303056,observed,CoreWeave,United States,262.0,252652.85497726125
+CoreWeave Denton TX,2025-12-31,94.0,67.0,64679.13087417888,,2.538094,observed,CoreWeave,United States,262.0,252652.85497726125
+CoreWeave Denton TX,2026-02-23,183.0,131.0,126326.42748863062,,4.962542,observed,CoreWeave,United States,262.0,252652.85497726125
+CoreWeave Denton TX,2026-03-02,183.0,131.0,126326.42748863062,,4.962542,observed,CoreWeave,United States,262.0,252652.85497726125
+CoreWeave Denton TX,2026-07-03,367.0,262.0,252652.85497726125,,9.925084,observed,CoreWeave,United States,262.0,252652.85497726125
+CoreWeave Denton TX,2026-09-01,367.0,262.0,252652.85497726125,,9.925084,observed,CoreWeave,United States,262.0,252652.85497726125
+CoreWeave Denton TX,2027-05-31,395.0,282.0,271854.4719555331,,10.682724,planned,CoreWeave,United States,262.0,252652.85497726125
+CoreWeave Ellendale ND,2023-10-31,0.0,0.0,0.0,0.0,0.0,observed,CoreWeave,United States,68.0,93481.55634158666
+CoreWeave Ellendale ND,2025-05-28,0.0,0.0,0.0,0.0,0.0,observed,CoreWeave,United States,68.0,93481.55634158666
+CoreWeave Ellendale ND,2025-08-29,0.0,0.0,0.0,0.0,0.0,observed,CoreWeave,United States,68.0,93481.55634158666
+CoreWeave Ellendale ND,2025-10-27,65.0,50.0,68721.57655381506,0.0,1.8941,observed,CoreWeave,United States,68.0,93481.55634158666
+CoreWeave Ellendale ND,2025-11-24,88.0,68.0,93481.55634158666,0.0,2.5759760000000003,observed,CoreWeave,United States,68.0,93481.55634158666
+CoreWeave Ellendale ND,2026-03-27,88.0,68.0,93481.55634158666,0.0,2.5759760000000003,observed,CoreWeave,United States,68.0,93481.55634158666
+CoreWeave Ellendale ND,2026-06-30,88.0,68.0,93481.55634158666,0.0,2.5759760000000003,observed,CoreWeave,United States,68.0,93481.55634158666
+CoreWeave Ellendale ND,2026-12-31,114.0,88.0,300151.59171298635,0.0,3.333616,planned,CoreWeave,United States,68.0,93481.55634158666
+CoreWeave Ellendale ND,2027-06-01,520.0,400.0,505305.7099545225,0.0,15.1528,planned,CoreWeave,United States,68.0,93481.55634158666
+CoreWeave Lancaster Greenfield site,2025-07-15,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,0.0,0.0
+CoreWeave Lancaster Greenfield site,2026-07-13,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,0.0,0.0
+CoreWeave Lancaster Greenfield site,2027-06-30,124.0,92.0,232945.93228903488,,3.485144,planned,CoreWeave,United States,0.0,0.0
+CoreWeave Marble NC,2024-06-25,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,65.0,78827.6907529055
+CoreWeave Marble NC,2026-03-13,50.4,36.0,43456.291056088936,,1.363752,observed,CoreWeave,United States,65.0,78827.6907529055
+CoreWeave Marble NC,2026-04-17,50.4,36.0,43456.291056088936,,1.363752,observed,CoreWeave,United States,65.0,78827.6907529055
+CoreWeave Marble NC,2026-05-06,91.0,65.0,78827.6907529055,,2.46233,observed,CoreWeave,United States,65.0,78827.6907529055
+CoreWeave Muskogee OK,2024-11-18,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,0.0,0.0
+CoreWeave Muskogee OK,2026-04-09,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,0.0,0.0
+CoreWeave Muskogee OK,2026-06-13,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,0.0,0.0
+CoreWeave Muskogee OK,2026-12-31,98.0,70.0,90955.02779181403,,2.65174,planned,CoreWeave,United States,0.0,0.0
+CoreWeave Muskogee OK,2027-12-31,181.0,153.0,198079.8383021728,,5.795946,planned,CoreWeave,United States,0.0,0.0
+CoreWeave Norway,2024-01-23,0.0,0.0,0.0,,0.0,observed,CoreWeave,Norway,42.0,50773.11773623042
+CoreWeave Norway,2025-07-27,55.0,42.0,50773.11773623042,,1.591044,observed,CoreWeave,Norway,42.0,50773.11773623042
+CoreWeave Norway,2026-04-25,55.0,42.0,50773.11773623042,,1.591044,observed,CoreWeave,Norway,42.0,50773.11773623042
+CoreWeave Norway,2026-08-15,55.0,42.0,50773.11773623042,,1.591044,observed,CoreWeave,Norway,42.0,50773.11773623042
+Coreweave Helios,2025-05-31,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,132.0,159551.768236855
+Coreweave Helios,2025-08-27,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,132.0,159551.768236855
+Coreweave Helios,2026-04-04,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,132.0,159551.768236855
+Coreweave Helios,2026-06-17,0.0,0.0,0.0,,0.0,observed,CoreWeave,United States,132.0,159551.768236855
+Coreweave Helios,2026-08-30,200.0,132.0,159551.768236855,,5.000424000000001,observed,CoreWeave,United States,132.0,159551.768236855
+Coreweave Helios,2028-01-01,600.0,396.0,478655.3047105645,,15.001272,planned,CoreWeave,United States,132.0,159551.768236855
+Coreweave Helios,2029-01-01,800.0,528.0,638207.072947418,,20.001696000000003,planned,CoreWeave,United States,132.0,159551.768236855
+Crusoe Abilene Expansion,2025-11-02,0.0,0.0,0.0,,0.0,observed,Microsoft,United States,0.0,0.0
+Crusoe Abilene Expansion,2026-01-15,0.0,0.0,0.0,,0.0,observed,Microsoft,United States,0.0,0.0
+Crusoe Abilene Expansion,2027-09-17,470.0,336.0,853966.649823143,,12.728352,planned,Microsoft,United States,0.0,0.0
+Crusoe Abilene Expansion,2027-11-11,941.0,672.0,1707933.299646286,,25.456704,planned,Microsoft,United States,0.0,0.0
+DayOne Kempas,2023-11-11,0.0,0.0,0.0,,0.0,observed,,Malaysia,421.691664,480638.7064173825
+DayOne Kempas,2025-09-15,0.0,0.0,0.0,,0.0,observed,,Malaysia,421.691664,480638.7064173825
+DayOne Kempas,2026-01-22,112.2767898,80.197707,91408.28701364326,,3.0380495365739995,observed,,Malaysia,421.691664,480638.7064173825
+DayOne Kempas,2026-06-01,312.5479392,223.248528,254455.78575037897,,8.457100737695999,observed,,Malaysia,421.691664,480638.7064173825
+DayOne Kempas,2026-08-10,312.5479392,223.248528,254455.78575037897,,8.457100737695999,observed,,Malaysia,421.691664,480638.7064173825
+DayOne Kempas,2026-09-01,451.4581344,322.470096,367547.2460838808,,12.215812176672,observed,,Malaysia,421.691664,480638.7064173825
+DayOne Kempas,2026-10-01,590.3683296,421.691664,480638.7064173825,,15.974523615648,observed,,Malaysia,421.691664,480638.7064173825
+DayOne Nusajaya,2023-06-01,0.0,0.0,0.0,,0.0,observed,,Malaysia,473.0,583836.7862556847
+DayOne Nusajaya,2024-12-31,70.0,50.0,34399.727134916626,,1.8941,observed,,Malaysia,473.0,583836.7862556847
+DayOne Nusajaya,2026-01-22,336.0,240.0,281670.4396159676,,9.09168,observed,,Malaysia,473.0,583836.7862556847
+DayOne Nusajaya,2026-04-05,336.0,240.0,281670.4396159676,,9.09168,observed,,Malaysia,473.0,583836.7862556847
+DayOne Nusajaya,2026-10-02,662.0,473.0,583836.7862556847,,17.918186,observed,,Malaysia,473.0,583836.7862556847
+EcoDataCenter 2,2025-09-01,0.0,0.0,0.0,,0.0,observed,Mistral AI,Sweden,0.0,0.0
+EcoDataCenter 2,2026-05-09,0.0,0.0,0.0,,0.0,observed,Mistral AI,Sweden,0.0,0.0
+EcoDataCenter 2,2026-08-17,0.0,0.0,0.0,,0.0,observed,Mistral AI,Sweden,0.0,0.0
+EcoDataCenter 2,2027-06-30,34.0,24.0,69460.58615462355,,0.909168,planned,Mistral AI,Sweden,0.0,0.0
+EcoDataCenter 2,2028-06-30,67.0,48.0,138912.3294593229,,1.818336,planned,Mistral AI,Sweden,0.0,0.0
+Envision Galaxy Ulanqab,2025-08-01,0.0,0.0,0.0,,0.0,observed,,China,118.0,47931.27842344619
+Envision Galaxy Ulanqab,2026-05-11,0.0,0.0,0.0,,0.0,observed,,China,118.0,47931.27842344619
+Envision Galaxy Ulanqab,2026-08-06,0.0,0.0,0.0,,0.0,observed,,China,118.0,47931.27842344619
+Envision Galaxy Ulanqab,2026-09-05,0.0,0.0,0.0,,0.0,observed,,China,118.0,47931.27842344619
+Envision Galaxy Ulanqab,2026-11-01,153.0,118.0,47931.27842344619,,4.470076,observed,,China,118.0,47931.27842344619
+Envision Galaxy Ulanqab,2027-07-01,306.0,235.0,88575.03789792824,,8.90227,planned,,China,118.0,47931.27842344619
+Envision Galaxy Ulanqab,2027-12-01,612.0,470.0,169868.62051541184,,17.80454,planned,,China,118.0,47931.27842344619
+Goodnight,2025-05-19,0.0,0.0,0.0,,0.0,observed,Google,United States,0.0,0.0
+Goodnight,2025-10-16,0.0,0.0,0.0,,0.0,observed,Google,United States,0.0,0.0
+Goodnight,2025-12-23,0.0,0.0,0.0,,0.0,observed,Google,United States,0.0,0.0
+Goodnight,2026-04-16,0.0,0.0,0.0,,0.0,observed,Google,United States,0.0,0.0
+Goodnight,2027-03-15,132.5,103.0,124305.20464881252,,3.901846,planned,Google,United States,0.0,0.0
+Goodnight,2027-05-15,265.0,206.0,249115.7150075796,,7.803692,planned,Google,United States,0.0,0.0
+Goodnight,2027-10-01,1294.1,1006.0,2278928.7518948964,,38.109292,planned,Google,United States,0.0,0.0
+Google Arcola,2024-10-01,0.0,0.0,0.0,,0.0,observed,Google,United States,77.0,108135.4219302678
+Google Arcola,2025-09-08,0.0,0.0,0.0,,0.0,observed,Google,United States,77.0,108135.4219302678
+Google Arcola,2026-04-09,0.0,0.0,0.0,,0.0,observed,Google,United States,77.0,108135.4219302678
+Google Arcola,2026-06-16,93.0,77.0,108135.4219302678,,2.916914,observed,Google,United States,77.0,108135.4219302678
+Google Bristow,2021-07-01,0.0,0.0,0.0,,0.0,observed,Google,United States,238.0,209860.5356240525
+Google Bristow,2024-04-29,104.0,87.0,43895.6038403234,,3.2957339999999995,observed,Google,United States,238.0,209860.5356240525
+Google Bristow,2025-04-29,208.0,174.0,120248.61040929765,,6.591467999999999,observed,Google,United States,238.0,209860.5356240525
+Google Bristow,2026-05-20,286.0,238.0,209860.5356240525,,9.015916,observed,Google,United States,238.0,209860.5356240525
+Google Cedar Rapids,2024-06-14,0.0,0.0,0.0,,0.0,observed,Google,United States,0.0,0.0
+Google Cedar Rapids,2025-10-27,0.0,0.0,0.0,,0.0,observed,Google,United States,0.0,0.0
+Google Cedar Rapids,2025-12-29,0.0,0.0,0.0,,0.0,observed,Google,United States,0.0,0.0
+Google Cedar Rapids,2026-04-16,0.0,0.0,0.0,,0.0,observed,Google,United States,0.0,0.0
+Google Cedar Rapids,2026-08-31,0.0,0.0,0.0,,0.0,observed,Google,United States,0.0,0.0
+Google Cedar Rapids,2026-10-23,0.0,0.0,0.0,,0.0,observed,Google,United States,0.0,0.0
+Google Cedar Rapids,2026-12-31,175.0,145.0,323001.5159171299,,5.492889999999999,planned,Google,United States,0.0,0.0
+Google Cedar Rapids,2027-08-28,349.0,291.0,810914.6033350177,,11.023661999999998,planned,Google,United States,0.0,0.0
+Google Cedar Rapids,2027-12-26,524.0,436.0,1370742.7993936331,,16.516552,planned,Google,United States,0.0,0.0
+Google Cedar Rapids,2029-03-23,698.0,582.0,2484032.339565437,,22.047324,planned,Google,United States,0.0,0.0
+Google Columbus,2021-10-01,0.0,0.0,0.0,,0.0,observed,Google,United States,303.0,331985.85144012125
+Google Columbus,2023-07-01,0.0,0.0,0.0,,0.0,observed,Google,United States,303.0,331985.85144012125
+Google Columbus,2024-04-01,78.0,65.0,32794.34057604851,,2.46233,observed,Google,United States,303.0,331985.85144012125
+Google Columbus,2025-03-01,156.0,130.0,89944.416371905,,4.92466,observed,Google,United States,303.0,331985.85144012125
+Google Columbus,2025-10-01,260.0,216.0,211217.7867609904,,8.182512,observed,Google,United States,303.0,331985.85144012125
+Google Columbus,2026-02-21,260.0,216.0,211217.7867609904,,8.182512,observed,Google,United States,303.0,331985.85144012125
+Google Columbus,2026-05-01,364.0,303.0,331985.85144012125,,11.478246,observed,Google,United States,303.0,331985.85144012125
+Google Columbus,2026-08-05,364.0,303.0,331985.85144012125,,11.478246,observed,Google,United States,303.0,331985.85144012125
+Google Columbus,2027-07-01,464.0,386.0,576048.5093481556,,14.622452,planned,Google,United States,303.0,331985.85144012125
+Google Council Bluffs (East),2022-09-06,0.0,0.0,0.0,,0.0,observed,Google,United States,237.0,255684.6892369884
+Google Council Bluffs (East),2024-11-19,95.0,79.0,48660.93986862052,,2.992678,observed,Google,United States,237.0,255684.6892369884
+Google Council Bluffs (East),2025-06-15,190.0,158.0,145528.04446690247,,5.985356,observed,Google,United States,237.0,255684.6892369884
+Google Council Bluffs (East),2025-07-19,190.0,158.0,145528.04446690247,,5.985356,observed,Google,United States,237.0,255684.6892369884
+Google Council Bluffs (East),2026-01-11,190.0,158.0,145528.04446690247,,5.985356,observed,Google,United States,237.0,255684.6892369884
+Google Council Bluffs (East),2026-07-07,284.0,237.0,255684.6892369884,,8.978034,observed,Google,United States,237.0,255684.6892369884
+Google Fort Wayne,2024-04-01,0.0,0.0,0.0,,0.0,observed,Google,United States,173.0,383021.72814552806
+Google Fort Wayne,2024-09-13,0.0,0.0,0.0,,0.0,observed,Google,United States,173.0,383021.72814552806
+Google Fort Wayne,2025-06-10,0.0,0.0,0.0,,0.0,observed,Google,United States,173.0,383021.72814552806
+Google Fort Wayne,2025-10-01,0.0,0.0,0.0,,0.0,observed,Google,United States,173.0,383021.72814552806
+Google Fort Wayne,2026-03-01,0.0,0.0,0.0,,0.0,observed,Google,United States,173.0,383021.72814552806
+Google Fort Wayne,2026-08-19,0.0,0.0,0.0,,0.0,observed,Google,United States,173.0,383021.72814552806
+Google Fort Wayne,2026-12-01,207.0,173.0,383021.72814552806,,6.553585999999999,observed,Google,United States,173.0,383021.72814552806
+Google Fort Wayne,2027-03-31,414.0,345.0,823648.3072258716,,13.06929,planned,Google,United States,173.0,383021.72814552806
+Google Fort Wayne,2027-08-28,621.0,518.0,1399696.8165740273,,19.622876,planned,Google,United States,173.0,383021.72814552806
+Google Fort Wayne,2028-01-25,828.0,690.0,2066700.353713997,,26.13858,planned,Google,United States,173.0,383021.72814552806
+Google Fort Wayne,2028-06-23,1035.0,863.0,2940879.231935321,,32.692166,planned,Google,United States,173.0,383021.72814552806
+Google Kansas City East,2023-12-01,0.0,0.0,0.0,,0.0,observed,Google,United States,105.0,202627.5896917635
+Google Kansas City East,2024-03-01,0.0,0.0,0.0,,0.0,observed,Google,United States,105.0,202627.5896917635
+Google Kansas City East,2024-10-01,0.0,0.0,0.0,,0.0,observed,Google,United States,105.0,202627.5896917635
+Google Kansas City East,2025-07-01,0.0,0.0,0.0,,0.0,observed,Google,United States,105.0,202627.5896917635
+Google Kansas City East,2025-11-01,0.0,0.0,0.0,,0.0,observed,Google,United States,105.0,202627.5896917635
+Google Kansas City East,2026-04-16,0.0,0.0,0.0,,0.0,observed,Google,United States,105.0,202627.5896917635
+Google Kansas City East,2026-08-01,126.0,105.0,202627.5896917635,,3.97761,observed,Google,United States,105.0,202627.5896917635
+Google Lancaster,2021-10-01,0.0,0.0,0.0,,0.0,observed,Google,United States,137.0,130368.8731682668
+Google Lancaster,2024-01-01,82.0,68.0,34663.97170288024,,2.5759760000000003,observed,Google,United States,137.0,130368.8731682668
+Google Lancaster,2025-09-11,82.0,68.0,34663.97170288024,,2.5759760000000003,observed,Google,United States,137.0,130368.8731682668
+Google Lancaster,2025-10-31,164.0,137.0,130368.8731682668,,5.189834,observed,Google,United States,137.0,130368.8731682668
+Google Lancaster,2026-03-12,164.0,137.0,130368.8731682668,,5.189834,observed,Google,United States,137.0,130368.8731682668
+Google Lincoln,2023-06-01,0.0,0.0,0.0,,0.0,observed,Google,United States,141.0,197574.53259221828
+Google Lincoln,2025-10-23,0.0,0.0,0.0,,0.0,observed,Google,United States,141.0,197574.53259221828
+Google Lincoln,2026-05-12,170.0,141.0,197574.53259221828,,5.341361999999999,observed,Google,United States,141.0,197574.53259221828
+Google Lincoln,2027-10-01,339.0,283.0,672056.5942395149,,10.720606,planned,Google,United States,141.0,197574.53259221828
+Google Mesa,2023-08-01,0.0,0.0,0.0,,0.0,observed,Google,United States,183.0,289540.17180394137
+Google Mesa,2025-07-01,126.0,90.0,110156.6447700859,,3.40938,observed,Google,United States,183.0,289540.17180394137
+Google Mesa,2025-09-07,126.0,90.0,110156.6447700859,,3.40938,observed,Google,United States,183.0,289540.17180394137
+Google Mesa,2026-05-15,126.0,90.0,110156.6447700859,,3.40938,observed,Google,United States,183.0,289540.17180394137
+Google Mesa,2026-08-15,237.0,183.0,289540.17180394137,,6.932405999999999,observed,Google,United States,183.0,289540.17180394137
+Google Midlothian,2023-04-01,0.0,0.0,0.0,,0.0,observed,Google,United States,103.0,143580.85118746842
+Google Midlothian,2024-10-01,0.0,0.0,0.0,,0.0,observed,Google,United States,103.0,143580.85118746842
+Google Midlothian,2026-04-19,82.0,69.0,95743.48069732188,,2.613858,observed,Google,United States,103.0,143580.85118746842
+Google Midlothian,2026-07-01,123.0,103.0,143580.85118746842,,3.901846,observed,Google,United States,103.0,143580.85118746842
+Google New Albany,2021-03-01,0.0,0.0,,,0.0,observed,Google,United States,333.0,323900.9600808489
+Google New Albany,2024-04-20,80.0,67.0,33703.89085396665,0.845,2.538094,observed,Google,United States,333.0,323900.9600808489
+Google New Albany,2024-09-13,173.0,144.0,72764.02223345124,0.966,5.455007999999999,observed,Google,United States,333.0,323900.9600808489
+Google New Albany,2025-06-01,267.0,222.0,167761.49570490146,,8.409804000000001,observed,Google,United States,333.0,323900.9600808489
+Google New Albany,2025-10-14,400.0,333.0,323900.9600808489,,12.614706,observed,Google,United States,333.0,323900.9600808489
+Google New Albany,2026-01-18,400.0,333.0,323900.9600808489,,12.614706,observed,Google,United States,333.0,323900.9600808489
+Google New Albany,2026-03-12,400.0,333.0,323900.9600808489,,12.614706,observed,Google,United States,333.0,323900.9600808489
+Google New Albany,2026-05-18,400.0,333.0,323900.9600808489,,12.614706,observed,Google,United States,333.0,323900.9600808489
+Google Omaha,2021-11-25,0.0,0.0,0.0,,0.0,observed,Google,United States,237.0,198585.14401212733
+Google Omaha,2024-04-08,95.0,79.0,39868.62051541182,,2.992678,observed,Google,United States,237.0,198585.14401212733
+Google Omaha,2024-07-29,95.0,79.0,39868.62051541182,0.088,2.992678,observed,Google,United States,237.0,198585.14401212733
+Google Omaha,2024-11-19,189.0,158.0,88428.49924204143,,5.985356,observed,Google,United States,237.0,198585.14401212733
+Google Omaha,2025-03-16,189.0,158.0,88428.49924204143,,5.985356,observed,Google,United States,237.0,198585.14401212733
+Google Omaha,2025-04-21,189.0,158.0,88428.49924204143,,5.985356,observed,Google,United States,237.0,198585.14401212733
+Google Omaha,2025-10-21,189.0,158.0,88428.49924204143,,5.985356,observed,Google,United States,237.0,198585.14401212733
+Google Omaha,2026-05-15,189.0,158.0,88428.49924204143,,5.985356,observed,Google,United States,237.0,198585.14401212733
+Google Omaha,2026-06-30,284.0,237.0,198585.14401212733,,8.978034,observed,Google,United States,237.0,198585.14401212733
+Google Omaha,2028-01-23,379.0,316.0,502779.18140474986,,11.970712,planned,Google,United States,237.0,198585.14401212733
+Google Omaha,2028-07-23,474.0,395.0,904497.2208185951,,14.96339,planned,Google,United States,237.0,198585.14401212733
+Google Papillion,2020-03-04,0.0,0.0,0.0,,0.0,observed,Google,United States,237.0,100555.83628094998
+Google Papillion,2022-10-16,0.0,0.0,0.0,,0.0,observed,Google,United States,237.0,100555.83628094998
+Google Papillion,2023-01-23,95.0,79.0,21424.962102071757,,2.992678,observed,Google,United States,237.0,100555.83628094998
+Google Papillion,2024-02-15,95.0,79.0,21424.962102071757,,2.992678,observed,Google,United States,237.0,100555.83628094998
+Google Papillion,2024-08-03,284.0,237.0,100555.83628094998,0.088,8.978034,observed,Google,United States,237.0,100555.83628094998
+Google Papillion,2025-11-03,284.0,237.0,100555.83628094998,,8.978034,observed,Google,United States,237.0,100555.83628094998
+Google Papillion,2026-05-04,284.0,237.0,100555.83628094998,,8.978034,observed,Google,United States,237.0,100555.83628094998
+Google Pryor (North),2019-08-01,0.0,0.0,0.0,,0.0,observed,Google,United States,368.0,636685.1945426983
+Google Pryor (North),2024-07-19,63.0,53.0,26376.958059626075,2.282739726,2.007746,observed,Google,United States,368.0,636685.1945426983
+Google Pryor (North),2025-01-28,63.0,53.0,26376.958059626075,,2.007746,observed,Google,United States,368.0,636685.1945426983
+Google Pryor (North),2025-10-19,63.0,53.0,26376.958059626075,,2.007746,observed,Google,United States,368.0,636685.1945426983
+Google Pryor (North),2026-05-26,63.0,53.0,26376.958059626075,,2.007746,observed,Google,United States,368.0,636685.1945426983
+Google Pryor (North),2026-09-06,442.0,368.0,636685.1945426983,,13.940576,observed,Google,United States,368.0,636685.1945426983
+Google Red Oak,2023-04-30,0.0,0.0,0.0,,0.0,observed,Google,United States,154.0,279434.0576048509
+Google Red Oak,2025-08-25,93.0,77.0,108135.4219302678,,2.916914,observed,Google,United States,154.0,279434.0576048509
+Google Red Oak,2026-02-06,93.0,77.0,108135.4219302678,,2.916914,observed,Google,United States,154.0,279434.0576048509
+Google Red Oak,2026-12-01,185.0,154.0,279434.0576048509,,5.8338280000000005,observed,Google,United States,154.0,279434.0576048509
+Google Storey County,2019-03-18,0.0,0.0,0.0,0.0,0.0,observed,Google,United States,161.0,133906.01313794847
+Google Storey County,2023-08-30,107.0,81.0,35219.807983830215,0.0005,3.068442,observed,Google,United States,161.0,133906.01313794847
+Google Storey County,2025-03-11,107.0,81.0,35219.807983830215,,3.068442,observed,Google,United States,161.0,133906.01313794847
+Google Storey County,2025-06-30,214.0,161.0,133906.01313794847,,6.0990020000000005,observed,Google,United States,161.0,133906.01313794847
+Google Storey County,2025-09-28,214.0,161.0,133906.01313794847,,6.0990020000000005,observed,Google,United States,161.0,133906.01313794847
+Google Storey County,2026-04-13,214.0,161.0,133906.01313794847,,6.0990020000000005,observed,Google,United States,161.0,133906.01313794847
+Google Storey County,2027-06-30,389.0,300.0,540677.109651339,,11.3646,planned,Google,United States,161.0,133906.01313794847
+Google The Dalles,2023-03-01,0.0,0.0,0.0,,0.0,observed,Google,United States,154.0,175341.0813542193
+Google The Dalles,2025-03-07,93.0,77.0,67710.96513390601,,2.916914,observed,Google,United States,154.0,175341.0813542193
+Google The Dalles,2026-04-29,185.0,154.0,175341.0813542193,,5.8338280000000005,observed,Google,United States,154.0,175341.0813542193
+Google Waltham Cross,2024-01-01,0.0,0.0,0.0,,0.0,observed,Google,United Kingdom,88.0,123799.898938858
+Google Waltham Cross,2025-09-01,124.0,88.0,123799.898938858,,3.333616,observed,Google,United Kingdom,88.0,123799.898938858
+Google Waltham Cross,2026-04-23,124.0,88.0,123799.898938858,,3.333616,observed,Google,United Kingdom,88.0,123799.898938858
+Huawei Horinger,2023-10-08,0.0,0.0,0.0,0.0,0.0,observed,Huawei,China,169.9,81043.96159676605
+Huawei Horinger,2025-02-24,0.0,0.0,0.0,0.0,0.0,observed,Huawei,China,169.9,81043.96159676605
+Huawei Horinger,2025-06-08,0.0,0.0,0.0,0.0,0.0,observed,Huawei,China,169.9,81043.96159676605
+Huawei Horinger,2025-06-11,53.0,42.4,19002.67812026276,,1.6061968,observed,Huawei,China,169.9,81043.96159676605
+Huawei Horinger,2026-03-05,53.0,42.4,19002.67812026276,,1.6061968,observed,Huawei,China,169.9,81043.96159676605
+Huawei Horinger,2026-05-12,108.6,86.8,40622.132390096005,,3.2881576,observed,Huawei,China,169.9,81043.96159676605
+Huawei Horinger,2026-06-07,108.6,86.8,40622.132390096005,,3.2881576,observed,Huawei,China,169.9,81043.96159676605
+Huawei Horinger,2026-08-18,212.4,169.9,81043.96159676605,,6.4361518,observed,Huawei,China,169.9,81043.96159676605
+Huawei Horinger,2026-12-22,270.5,216.4,103644.264780192,,8.1976648,planned,Huawei,China,169.9,81043.96159676605
+Huawei Horinger,2028-02-17,438.8,351.1,140820.61647296615,,13.3003702,planned,Huawei,China,169.9,81043.96159676605
+Huawei Wuhu,2022-12-01,0.0,0.0,0.0,0.0,0.0,observed,Huawei,China,197.0,52830.72258716523
+Huawei Wuhu,2025-01-01,57.0,44.0,7544.871147043961,0.0,1.6668079999999998,observed,Huawei,China,197.0,52830.72258716523
+Huawei Wuhu,2025-03-01,153.0,118.0,19815.411824153613,0.0,4.470076,observed,Huawei,China,197.0,52830.72258716523
+Huawei Wuhu,2025-11-01,202.0,156.0,36010.30823648307,0.0,5.909592,observed,Huawei,China,197.0,52830.72258716523
+Huawei Wuhu,2026-01-24,202.0,156.0,36010.30823648307,0.0,5.909592,observed,Huawei,China,197.0,52830.72258716523
+Huawei Wuhu,2026-06-01,202.0,156.0,36010.30823648307,0.0,5.909592,observed,Huawei,China,197.0,52830.72258716523
+Huawei Wuhu,2026-08-06,202.0,156.0,36010.30823648307,0.0,5.909592,observed,Huawei,China,197.0,52830.72258716523
+Huawei Wuhu,2026-11-01,256.0,197.0,52830.72258716523,0.0,7.462754,observed,Huawei,China,197.0,52830.72258716523
+Huawei Wuhu,2026-12-31,468.0,360.0,119460.83880747852,0.0,13.63752,planned,Huawei,China,197.0,52830.72258716523
+Huawei Wuhu,2027-12-01,589.0,453.0,151419.40373926226,0.0,17.160546,planned,Huawei,China,197.0,52830.72258716523
+Meta Aiken,2024-05-30,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,129.0,147043.96159676605
+Meta Aiken,2026-04-08,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,129.0,147043.96159676605
+Meta Aiken,2026-08-07,90.0,69.0,78322.38504295099,,2.613858,observed,Meta,United States,129.0,147043.96159676605
+Meta Aiken,2026-11-05,168.0,129.0,147043.96159676605,,4.8867780000000005,observed,Meta,United States,129.0,147043.96159676605
+Meta Bowling Green,2024-11-01,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+Meta Bowling Green,2026-02-14,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+Meta Bowling Green,2026-07-30,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+Meta Bowling Green,2027-02-01,117.0,86.0,104469.42900454775,,3.257852,planned,Meta,United States,0.0,0.0
+Meta Bowling Green,2027-04-01,220.0,163.0,197001.0106114199,,6.174766,planned,Meta,United States,0.0,0.0
+Meta Bowling Green,2028-01-01,570.0,422.0,855159.1712986357,,15.986204,planned,Meta,United States,0.0,0.0
+Meta Cheyenne,2024-05-01,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,152.0,172814.5528044467
+Meta Cheyenne,2025-01-30,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,152.0,172814.5528044467
+Meta Cheyenne,2026-03-22,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,152.0,172814.5528044467
+Meta Cheyenne,2026-07-25,182.0,152.0,172814.5528044467,,5.758064,observed,Meta,United States,152.0,172814.5528044467
+Meta Cheyenne,2027-02-15,249.0,207.0,235977.766548762,,7.841574,planned,Meta,United States,152.0,172814.5528044467
+Meta Eagle Mountain,2023-08-01,0.0,0.0,0.0,,0.0,observed,Meta,United States,133.0,151354.21930267813
+Meta Eagle Mountain,2025-09-08,0.0,0.0,0.0,,0.0,observed,Meta,United States,133.0,151354.21930267813
+Meta Eagle Mountain,2025-12-07,179.0,133.0,151354.21930267813,,5.038306,observed,Meta,United States,133.0,151354.21930267813
+Meta Eagle Mountain,2026-05-02,179.0,133.0,151354.21930267813,,5.038306,observed,Meta,United States,133.0,151354.21930267813
+Meta Gallatin,2023-09-11,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,87.0,99545.22486104092
+Meta Gallatin,2026-02-09,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,87.0,99545.22486104092
+Meta Gallatin,2026-08-24,114.0,87.0,99545.22486104092,0.0,3.2957339999999995,observed,Meta,United States,87.0,99545.22486104092
+Meta Huntsville,2021-12-13,0.0,0.0,0.0,,0.0,observed,Meta,United States,146.0,166760.9903991915
+Meta Huntsville,2025-03-03,0.0,0.0,0.0,,0.0,observed,Meta,United States,146.0,166760.9903991915
+Meta Huntsville,2025-11-04,0.0,0.0,0.0,,0.0,observed,Meta,United States,146.0,166760.9903991915
+Meta Huntsville,2026-02-02,0.0,0.0,0.0,,0.0,observed,Meta,United States,146.0,166760.9903991915
+Meta Huntsville,2026-03-04,105.0,78.0,88433.55229914098,,2.954796,observed,Meta,United States,146.0,166760.9903991915
+Meta Huntsville,2026-06-02,198.0,146.0,166760.9903991915,,5.530772,observed,Meta,United States,146.0,166760.9903991915
+Meta Hyperion,2024-12-20,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+Meta Hyperion,2025-10-19,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+Meta Hyperion,2026-04-19,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+Meta Hyperion,2026-09-19,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+Meta Hyperion,2028-12-31,1508.0,1117.0,2835795.8564931783,,42.314194,planned,Meta,United States,0.0,0.0
+Meta Hyperion,2029-12-31,2786.0,2064.0,5239919.151086408,,78.18844800000001,planned,Meta,United States,0.0,0.0
+Meta Jeffersonville,2024-02-01,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,178.0,203132.89540171804
+Meta Jeffersonville,2026-03-06,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,178.0,203132.89540171804
+Meta Jeffersonville,2026-06-04,241.0,178.0,203132.89540171804,,6.742996,observed,Meta,United States,178.0,203132.89540171804
+Meta Kuna,2022-07-01,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,152.0,173247.67205659422
+Meta Kuna,2026-03-15,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,152.0,173247.67205659422
+Meta Kuna,2026-06-01,198.0,152.0,173247.67205659422,0.07,5.758064,observed,Meta,United States,152.0,173247.67205659422
+Meta Los Lunas,2024-07-24,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,118.0,133906.01313794847
+Meta Los Lunas,2026-03-01,114.0,87.0,99545.22486104092,,3.2957339999999995,observed,Meta,United States,118.0,133906.01313794847
+Meta Los Lunas,2026-07-28,114.0,87.0,99545.22486104092,,3.2957339999999995,observed,Meta,United States,118.0,133906.01313794847
+Meta Los Lunas,2026-10-26,147.0,118.0,133906.01313794847,,4.470076,observed,Meta,United States,118.0,133906.01313794847
+Meta Los Lunas,2028-01-01,273.0,218.0,869125.8211217787,,8.258276,planned,Meta,United States,118.0,133906.01313794847
+Meta Montgomery,2024-03-01,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,153.0,174517.43304699342
+Meta Montgomery,2025-07-04,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,153.0,174517.43304699342
+Meta Montgomery,2026-03-20,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,153.0,174517.43304699342
+Meta Montgomery,2026-06-18,199.0,153.0,174517.43304699342,,5.795946,observed,Meta,United States,153.0,174517.43304699342
+Meta Montgomery,2027-02-02,266.0,204.0,232968.6710459828,,7.727927999999999,planned,Meta,United States,153.0,174517.43304699342
+Meta Montgomery,2027-02-23,465.0,358.0,407486.10409297625,,13.561756,planned,Meta,United States,153.0,174517.43304699342
+Meta Prometheus,2022-04-14,0.0,0.0,0.0,,0.0,observed,Meta,United States,676.0,770145.528044467
+Meta Prometheus,2025-06-01,0.0,0.0,0.0,,0.0,observed,Meta,United States,676.0,770145.528044467
+Meta Prometheus,2025-09-20,0.0,0.0,0.0,,0.0,observed,Meta,United States,676.0,770145.528044467
+Meta Prometheus,2025-10-14,99.0,76.0,86623.83527033855,,2.879032,observed,Meta,United States,676.0,770145.528044467
+Meta Prometheus,2026-01-18,478.0,368.0,419441.7331985852,,13.940576,observed,Meta,United States,676.0,770145.528044467
+Meta Prometheus,2026-03-12,478.0,368.0,419441.7331985852,,13.940576,observed,Meta,United States,676.0,770145.528044467
+Meta Prometheus,2026-05-18,478.0,368.0,419441.7331985852,,13.940576,observed,Meta,United States,676.0,770145.528044467
+Meta Prometheus,2026-08-31,612.0,471.0,536343.0015159171,,17.842422,observed,Meta,United States,676.0,770145.528044467
+Meta Prometheus,2026-11-30,878.0,676.0,770145.528044467,,25.608232,observed,Meta,United States,676.0,770145.528044467
+Meta Prometheus,2027-01-15,962.0,740.0,843091.9151086408,,28.03268,planned,Meta,United States,676.0,770145.528044467
+Meta Prometheus,2027-04-15,1045.0,804.0,916038.3021728146,,30.457128000000004,planned,Meta,United States,676.0,770145.528044467
+Meta Prometheus,2027-07-14,1128.0,868.0,988984.6892369884,,32.881575999999995,planned,Meta,United States,676.0,770145.528044467
+Meta Prometheus,2028-07-01,1328.0,1022.0,1164336.5841334006,,38.715404,planned,Meta,United States,676.0,770145.528044467
+Meta Rosemount,2024-02-01,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,178.0,215675.11520970188
+Meta Rosemount,2026-03-21,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,178.0,215675.11520970188
+Meta Rosemount,2026-06-19,241.0,178.0,215675.11520970188,,6.742996,observed,Meta,United States,178.0,215675.11520970188
+Meta Sarpy,2024-08-01,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,80.0,91965.63921172309
+Meta Sarpy,2026-05-04,0.0,0.0,0.0,0.0,0.0,observed,Meta,United States,80.0,91965.63921172309
+Meta Sarpy,2026-08-02,105.0,80.0,91965.63921172309,,3.03056,observed,Meta,United States,80.0,91965.63921172309
+Meta Temple,2022-04-01,0.0,0.0,0.0,,0.0,observed,Meta,United States,178.0,202472.98777125112
+Meta Temple,2023-02-05,0.0,0.0,0.0,,0.0,observed,Meta,United States,178.0,202472.98777125112
+Meta Temple,2023-04-01,0.0,0.0,0.0,,0.0,observed,Meta,United States,178.0,202472.98777125112
+Meta Temple,2025-11-15,0.0,0.0,0.0,,0.0,observed,Meta,United States,178.0,202472.98777125112
+Meta Temple,2025-12-09,198.0,152.0,173247.6719844078,,5.758064,observed,Meta,United States,178.0,202472.98777125112
+Meta Temple,2026-02-24,198.0,152.0,173247.6719844078,,5.758064,observed,Meta,United States,178.0,202472.98777125112
+Meta Temple,2026-09-30,231.0,178.0,202472.98777125112,,6.742996,observed,Meta,United States,178.0,202472.98777125112
+Meta-QTS Hillsboro 2,2021-04-01,0.0,0.0,0.0,,0.0,observed,Meta,United States,180.0,123839.0
+Meta-QTS Hillsboro 2,2023-04-29,0.0,0.0,0.0,,0.0,observed,Meta,United States,180.0,123839.0
+Meta-QTS Hillsboro 2,2023-08-02,61.0,45.0,30959.750025265286,,1.7046899999999998,observed,Meta,United States,180.0,123839.0
+Meta-QTS Hillsboro 2,2024-11-08,243.0,180.0,123839.0,,6.818759999999999,observed,Meta,United States,180.0,123839.0
+Meta-QTS Hillsboro 2,2025-04-14,243.0,180.0,123839.0,,6.818759999999999,observed,Meta,United States,180.0,123839.0
+Meta-QTS Hillsboro 2,2026-04-17,243.0,180.0,123839.0,,6.818759999999999,observed,Meta,United States,180.0,123839.0
+Microsoft Fairwater Atlanta,2023-04-09,0.0,0.0,0.0,,0.0,observed,Microsoft,United States,636.0,768768.7220818596
+Microsoft Fairwater Atlanta,2025-10-14,433.0,321.0,387981.9443658413,,12.160122,observed,Microsoft,United States,636.0,768768.7220818596
+Microsoft Fairwater Atlanta,2026-02-13,433.0,321.0,387981.9443658413,,12.160122,observed,Microsoft,United States,636.0,768768.7220818596
+Microsoft Fairwater Atlanta,2026-05-15,433.0,321.0,387981.9443658413,,12.160122,observed,Microsoft,United States,636.0,768768.7220818596
+Microsoft Fairwater Atlanta,2026-06-14,859.0,636.0,768768.7220818596,,24.092952,observed,Microsoft,United States,636.0,768768.7220818596
+Microsoft Fairwater Wisconsin,2023-07-14,0.0,0.0,0.0,0.0,0.0,observed,Microsoft,United States,369.0,445679.63617988885
+Microsoft Fairwater Wisconsin,2025-09-26,0.0,0.0,0.0,0.0,0.0,observed,Microsoft,United States,369.0,445679.63617988885
+Microsoft Fairwater Wisconsin,2026-01-28,0.0,0.0,0.0,0.0,0.0,observed,Microsoft,United States,369.0,445679.63617988885
+Microsoft Fairwater Wisconsin,2026-04-16,442.0,369.0,445679.63617988885,0.00771,13.978458,observed,Microsoft,United States,369.0,445679.63617988885
+Microsoft Fairwater Wisconsin,2026-05-15,442.0,369.0,445679.63617988885,,13.978458,observed,Microsoft,United States,369.0,445679.63617988885
+Microsoft Fairwater Wisconsin,2027-02-20,885.0,737.0,889338.0495199596,,27.919034,planned,Microsoft,United States,369.0,445679.63617988885
+Microsoft Fairwater Wisconsin,2028-05-13,2715.0,2263.0,4527539.161192521,,85.72696599999999,planned,Microsoft,United States,369.0,445679.63617988885
+Microsoft Goodyear,2021-06-21,0.0,0.0,0.0,,0.0,observed,Microsoft,United States,202.0,205154.1182415361
+Microsoft Goodyear,2023-04-24,53.0,40.0,29156.13946437595,,1.51528,observed,Microsoft,United States,202.0,205154.1182415361
+Microsoft Goodyear,2025-01-16,105.0,81.0,58110.15664477008,,3.068442,observed,Microsoft,United States,202.0,205154.1182415361
+Microsoft Goodyear,2025-09-01,263.0,202.0,205154.1182415361,,7.652164000000001,observed,Microsoft,United States,202.0,205154.1182415361
+Microsoft Goodyear,2025-11-12,263.0,202.0,205154.1182415361,,7.652164000000001,observed,Microsoft,United States,202.0,205154.1182415361
+Microsoft Goodyear,2026-04-27,263.0,202.0,205154.1182415361,,7.652164000000001,observed,Microsoft,United States,202.0,205154.1182415361
+Microsoft Narvik Norway,2023-07-01,0.0,0.0,0.0,,0.0,observed,Nscale,Norway,0.0,0.0
+Microsoft Narvik Norway,2025-06-27,0.0,0.0,0.0,,0.0,observed,Nscale,Norway,0.0,0.0
+Microsoft Narvik Norway,2025-08-01,0.0,0.0,0.0,,0.0,observed,Nscale,Norway,0.0,0.0
+Microsoft Narvik Norway,2026-05-31,0.0,0.0,0.0,,0.0,observed,Nscale,Norway,0.0,0.0
+Microsoft Narvik Norway,2026-07-05,0.0,0.0,0.0,,0.0,observed,Nscale,Norway,0.0,0.0
+Microsoft Narvik Norway,2026-12-31,124.0,92.0,265285.4977261243,,3.485144,planned,Nscale,Norway,0.0,0.0
+Microsoft Project Osmium,2018-12-18,0.0,0.0,0.0,,0.0,observed,Microsoft,United States,190.0,155634.15866599293
+Microsoft Project Osmium,2021-01-01,57.0,48.0,7882.769075290551,,1.818336,observed,Microsoft,United States,190.0,155634.15866599293
+Microsoft Project Osmium,2023-06-30,114.0,95.0,40576.04850934816,,3.59879,observed,Microsoft,United States,190.0,155634.15866599293
+Microsoft Project Osmium,2025-03-01,228.0,190.0,155634.15866599293,,7.19758,observed,Microsoft,United States,190.0,155634.15866599293
+Microsoft Project Osmium,2025-10-08,228.0,190.0,155634.15866599293,,7.19758,observed,Microsoft,United States,190.0,155634.15866599293
+Microsoft Project Osmium,2026-06-16,228.0,190.0,155634.15866599293,,7.19758,observed,Microsoft,United States,190.0,155634.15866599293
+Microsoft SAT14,2022-02-18,0.0,0.0,0.0,,0.0,observed,Microsoft,United States,47.0,45174.33046993431
+Microsoft SAT14,2024-07-01,26.0,19.0,12986.356745831228,,0.719758,observed,Microsoft,United States,47.0,45174.33046993431
+Microsoft SAT14,2025-08-03,26.0,19.0,12986.356745831228,,0.719758,observed,Microsoft,United States,47.0,45174.33046993431
+Microsoft SAT14,2026-02-28,26.0,19.0,12986.356745831228,,0.719758,observed,Microsoft,United States,47.0,45174.33046993431
+Microsoft SAT14,2026-03-31,66.0,47.0,45174.33046993431,,1.7804540000000002,observed,Microsoft,United States,47.0,45174.33046993431
+Microsoft SAT40,2018-12-28,0.0,0.0,0.0,,0.0,observed,Microsoft,United States,75.0,64679.13087417888
+Microsoft SAT40,2024-05-24,66.0,47.0,32390.096008084893,,1.7804540000000002,observed,Microsoft,United States,75.0,64679.13087417888
+Microsoft SAT40,2025-12-01,106.0,75.0,64679.13087417888,,2.84115,observed,Microsoft,United States,75.0,64679.13087417888
+Microsoft SAT40,2026-02-04,106.0,75.0,64679.13087417888,,2.84115,observed,Microsoft,United States,75.0,64679.13087417888
+Microsoft-Nebius New Jersey,2024-05-31,0.0,0.0,,,0.0,observed,Nebius,United States,50.0,56846.89236988378
+Microsoft-Nebius New Jersey,2025-12-15,0.0,0.0,0.0,,0.0,observed,Nebius,United States,50.0,56846.89236988378
+Microsoft-Nebius New Jersey,2026-04-15,70.0,50.0,56846.89236988378,,1.8941,observed,Nebius,United States,50.0,56846.89236988378
+Microsoft-Nebius New Jersey,2026-07-12,70.0,50.0,56846.89236988378,,1.8941,observed,Nebius,United States,50.0,56846.89236988378
+Mistral Bruyères-le-Châtel,2023-04-05,0.0,0.0,0.0,,0.0,observed,Mistral AI,France,31.0,34866.09398686205
+Mistral Bruyères-le-Châtel,2026-06-30,44.0,31.0,34866.09398686205,,1.174342,observed,Mistral AI,France,31.0,34866.09398686205
+Mistral Bruyères-le-Châtel,2026-07-04,44.0,31.0,34866.09398686205,,1.174342,observed,Mistral AI,France,31.0,34866.09398686205
+Nebius Mantsala,2024-10-08,48.0,40.0,25284.0,,1.51528,observed,Nebius,Finland,75.0,48527.92066700354
+Nebius Mantsala,2025-11-14,48.0,40.0,25284.0,,1.51528,observed,Nebius,Finland,75.0,48527.92066700354
+Nebius Mantsala,2026-03-31,90.0,75.0,48527.92066700354,,2.84115,observed,Nebius,Finland,75.0,48527.92066700354
+Nebius Mantsala,2026-06-29,90.0,75.0,48527.92066700354,,2.84115,observed,Nebius,Finland,75.0,48527.92066700354
+Nebius Mantsala,2027-12-31,196.0,145.0,226233.83274381,,5.492889999999999,planned,Nebius,Finland,75.0,48527.92066700354
+Nscale Keflavik,2022-07-08,0.0,0.0,0.0,,0.0,observed,Nscale,Iceland,5.11,5821.121778676099
+Nscale Keflavik,2023-05-01,0.0,0.0,0.0,,0.0,observed,Nscale,Iceland,5.11,5821.121778676099
+Nscale Keflavik,2026-01-23,0.0,0.0,0.0,,0.0,observed,Nscale,Iceland,5.11,5821.121778676099
+Nscale Keflavik,2026-04-23,6.64,5.11,5821.121778676099,,0.19357702,observed,Nscale,Iceland,5.11,5821.121778676099
+Nscale Keflavik,2026-06-30,6.64,5.11,5821.121778676099,,0.19357702,observed,Nscale,Iceland,5.11,5821.121778676099
+Nscale Keflavik,2026-07-27,6.64,5.11,5821.121778676099,,0.19357702,observed,Nscale,Iceland,5.11,5821.121778676099
+Nscale Keflavik,2026-12-31,13.28,10.21,11642.243557352198,,0.38677522,planned,Nscale,Iceland,5.11,5821.121778676099
+OpenAI Stargate Abilene,2024-05-31,0.0,0.0,0.0,,0.0,observed,Oracle,United States,824.0,1018696.3112683172
+OpenAI Stargate Abilene,2025-06-28,0.0,0.0,0.0,,0.0,observed,Oracle,United States,824.0,1018696.3112683172
+OpenAI Stargate Abilene,2025-09-26,144.0,103.0,127337.03890853966,,3.901846,observed,Oracle,United States,824.0,1018696.3112683172
+OpenAI Stargate Abilene,2025-12-24,288.0,206.0,254674.0778170793,,7.803692,observed,Oracle,United States,824.0,1018696.3112683172
+OpenAI Stargate Abilene,2026-01-15,288.0,206.0,254674.0778170793,,7.803692,observed,Oracle,United States,824.0,1018696.3112683172
+OpenAI Stargate Abilene,2026-03-24,288.0,206.0,254674.0778170793,,7.803692,observed,Oracle,United States,824.0,1018696.3112683172
+OpenAI Stargate Abilene,2026-05-23,577.0,412.0,509348.1556341586,,15.607384,observed,Oracle,United States,824.0,1018696.3112683172
+OpenAI Stargate Abilene,2026-07-28,577.0,412.0,509348.1556341586,,15.607384,observed,Oracle,United States,824.0,1018696.3112683172
+OpenAI Stargate Abilene,2026-09-10,865.0,618.0,764022.233451238,,23.411076,observed,Oracle,United States,824.0,1018696.3112683172
+OpenAI Stargate Abilene,2026-11-01,1154.0,824.0,1018696.3112683172,,31.214768,observed,Oracle,United States,824.0,1018696.3112683172
+OpenAI Stargate Lordstown,2025-10-12,0.0,0.0,0.0,,0.0,observed,Softbank,United States,0.0,0.0
+OpenAI Stargate Lordstown,2026-02-27,0.0,0.0,0.0,,0.0,observed,Softbank,United States,0.0,0.0
+OpenAI Stargate Lordstown,2026-07-30,0.0,0.0,0.0,,0.0,observed,Softbank,United States,0.0,0.0
+OpenAI Stargate Lordstown,2027-03-01,300.0,214.0,545730.1667508843,,8.106748,planned,Softbank,United States,0.0,0.0
+OpenAI Stargate Michigan,2025-12-04,0.0,0.0,0.0,,0.0,observed,Oracle,United States,0.0,0.0
+OpenAI Stargate Michigan,2026-01-20,0.0,0.0,0.0,,0.0,observed,Oracle,United States,0.0,0.0
+OpenAI Stargate Michigan,2026-03-12,0.0,0.0,0.0,,0.0,observed,Oracle,United States,0.0,0.0
+OpenAI Stargate Michigan,2028-12-31,1383.0,988.0,2880242.5467407783,,37.427416,planned,Oracle,United States,0.0,0.0
+OpenAI Stargate Milam,2025-09-27,0.0,0.0,0.0,,0.0,observed,Softbank,United States,0.0,0.0
+OpenAI Stargate Milam,2026-01-04,0.0,0.0,0.0,,0.0,observed,Softbank,United States,0.0,0.0
+OpenAI Stargate Milam,2026-03-23,0.0,0.0,0.0,,0.0,observed,Softbank,United States,0.0,0.0
+OpenAI Stargate Milam,2028-12-31,1200.0,857.0,2496210.207175341,,32.464873999999995,planned,Softbank,United States,0.0,0.0
+OpenAI Stargate New Mexico,2025-10-01,0.0,0.0,0.0,0.0,0.0,observed,Oracle,United States,0.0,0.0
+OpenAI Stargate New Mexico,2026-02-06,0.0,0.0,0.0,0.0,0.0,observed,Oracle,United States,0.0,0.0
+OpenAI Stargate New Mexico,2026-06-22,0.0,0.0,0.0,0.0,0.0,observed,Oracle,United States,0.0,0.0
+OpenAI Stargate New Mexico,2028-12-31,2450.0,1750.0,5103587.670540676,0.02,66.2935,planned,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2025-08-01,0.0,0.0,0.0,,0.0,observed,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2026-01-18,0.0,0.0,0.0,,0.0,observed,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2026-04-14,0.0,0.0,0.0,,0.0,observed,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2026-09-04,0.0,0.0,0.0,,0.0,observed,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2027-08-15,196.0,140.0,355229.9140980293,,5.30348,planned,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2027-10-19,392.0,280.0,712481.0510358767,,10.60696,planned,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2027-11-18,588.0,420.0,1066195.0480040424,,15.910439999999998,planned,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2028-02-11,784.0,560.0,1419909.044972208,,21.21392,planned,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2028-03-08,980.0,700.0,1778676.0990399192,,26.5174,planned,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2028-04-04,1176.0,840.0,2334512.379989894,,31.820879999999995,planned,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2028-05-12,1372.0,980.0,2890348.6609398685,,37.12436,planned,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2028-10-17,1568.0,1120.0,3451237.998989389,,42.42784,planned,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2028-10-18,1764.0,1260.0,4007074.2799393632,,47.73132,planned,Oracle,United States,0.0,0.0
+OpenAI Stargate Shackelford,2028-11-11,1960.0,1400.0,4562910.560889338,,53.0348,planned,Oracle,United States,0.0,0.0
+OpenAI Stargate UAE,2025-06-09,0.0,0.0,0.0,,0.0,observed,G42,United Arab Emirates,200.0,252652.85497726125
+OpenAI Stargate UAE,2025-11-16,0.0,0.0,0.0,,0.0,observed,G42,United Arab Emirates,200.0,252652.85497726125
+OpenAI Stargate UAE,2026-12-01,280.0,200.0,252652.85497726125,,7.5764,observed,G42,United Arab Emirates,200.0,252652.85497726125
+OpenAI Stargate UAE,2028-01-01,1400.0,1000.0,2021222.83981809,,37.882,planned,G42,United Arab Emirates,200.0,252652.85497726125
+OpenAI Stargate Wisconsin,2026-01-02,0.0,0.0,0.0,,0.0,observed,Oracle,United States,0.0,0.0
+OpenAI Stargate Wisconsin,2026-02-14,0.0,0.0,0.0,,0.0,observed,Oracle,United States,0.0,0.0
+OpenAI Stargate Wisconsin,2026-07-24,0.0,0.0,0.0,,0.0,observed,Oracle,United States,0.0,0.0
+OpenAI Stargate Wisconsin,2028-12-31,1300.0,902.0,2627589.691763517,,34.169564,planned,Oracle,United States,0.0,0.0
+Oracle Batam,2022-07-01,0.0,0.0,0.0,,0.0,observed,Oracle,Indonesia,72.0,84386.05356240526
+Oracle Batam,2025-05-15,43.0,33.0,40424.4567963618,,1.2501060000000002,observed,Oracle,Indonesia,72.0,84386.05356240526
+Oracle Batam,2025-06-13,43.0,33.0,40424.4567963618,,1.2501060000000002,observed,Oracle,Indonesia,72.0,84386.05356240526
+Oracle Batam,2025-10-01,43.0,33.0,40424.4567963618,,1.2501060000000002,observed,Oracle,Indonesia,72.0,84386.05356240526
+Oracle Batam,2026-03-19,43.0,33.0,40424.4567963618,,1.2501060000000002,observed,Oracle,Indonesia,72.0,84386.05356240526
+Oracle Batam,2026-04-17,94.0,72.0,84386.05356240526,,2.727504,observed,Oracle,Indonesia,72.0,84386.05356240526
+Oracle Batam,2026-05-06,94.0,72.0,84386.05356240526,,2.727504,observed,Oracle,Indonesia,72.0,84386.05356240526
+QTS Cedar Rapids,2025-01-17,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+QTS Cedar Rapids,2025-10-27,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+QTS Cedar Rapids,2026-04-16,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+QTS Cedar Rapids,2026-05-07,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+QTS Cedar Rapids,2026-10-23,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+QTS Cedar Rapids,2026-12-31,627.0,448.0,510478.8246513189,,16.971136,planned,Meta,United States,0.0,0.0
+QTS Cedar Rapids,2027-11-15,1587.0,1133.0,2250548.600358449,,42.920306,planned,Meta,United States,0.0,0.0
+QTS Eagle Mountain,2023-10-01,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+QTS Eagle Mountain,2025-09-08,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+QTS Eagle Mountain,2026-05-02,0.0,0.0,0.0,,0.0,observed,Meta,United States,0.0,0.0
+QTS Eagle Mountain,2026-12-31,274.0,203.0,231311.268317332,,7.690046000000001,planned,Meta,United States,0.0,0.0
+QTS Eagle Mountain,2027-07-01,411.0,304.0,346968.16574027285,,11.516128,planned,Meta,United States,0.0,0.0
+QTS Richmond 1,2023-09-01,0.0,0.0,0.0,,0.0,observed,,United States,238.0,242546.7407781708
+QTS Richmond 1,2023-11-02,0.0,0.0,0.0,,0.0,observed,,United States,238.0,242546.7407781708
+QTS Richmond 1,2024-01-29,66.0,47.0,33855.482566953004,,1.7804540000000002,observed,,United States,238.0,242546.7407781708
+QTS Richmond 1,2024-06-23,132.0,94.0,67710.96513390601,,3.5609080000000004,observed,,United States,238.0,242546.7407781708
+QTS Richmond 1,2025-02-04,199.0,142.0,125821.1217786761,,5.379244,observed,,United States,238.0,242546.7407781708
+QTS Richmond 1,2025-06-03,266.0,190.0,183931.27842344617,,7.19758,observed,,United States,238.0,242546.7407781708
+QTS Richmond 1,2025-11-19,333.0,238.0,242546.7407781708,,9.015916,observed,,United States,238.0,242546.7407781708
+QTS Richmond 1,2025-12-31,333.0,238.0,242546.7407781708,,9.015916,observed,,United States,238.0,242546.7407781708
+QTS Richmond 1,2026-02-13,333.0,238.0,242546.7407781708,,9.015916,observed,,United States,238.0,242546.7407781708
+QTS Richmond 2,2022-04-01,0.0,0.0,0.0,0.0,0.0,observed,,United States,180.0,182920.66700353715
+QTS Richmond 2,2024-01-29,0.0,0.0,0.0,,0.0,observed,,United States,180.0,182920.66700353715
+QTS Richmond 2,2024-06-23,0.0,0.0,0.0,,0.0,observed,,United States,180.0,182920.66700353715
+QTS Richmond 2,2025-02-04,101.0,72.0,52046.48812531582,,2.727504,observed,,United States,180.0,182920.66700353715
+QTS Richmond 2,2025-11-19,101.0,72.0,52046.48812531582,,2.727504,observed,,United States,180.0,182920.66700353715
+QTS Richmond 2,2025-12-31,202.0,144.0,138959.0702374937,,5.455007999999999,observed,,United States,180.0,182920.66700353715
+QTS Richmond 2,2026-02-13,202.0,144.0,138959.0702374937,,5.455007999999999,observed,,United States,180.0,182920.66700353715
+QTS Richmond 2,2026-05-14,252.0,180.0,182920.66700353715,,6.818759999999999,observed,,United States,180.0,182920.66700353715
+QTS Richmond 3,2024-04-01,0.0,0.0,0.0,,0.0,observed,,United States,144.0,174835.77564426477
+QTS Richmond 3,2025-02-04,0.0,0.0,0.0,,0.0,observed,,United States,144.0,174835.77564426477
+QTS Richmond 3,2025-11-19,0.0,0.0,0.0,,0.0,observed,,United States,144.0,174835.77564426477
+QTS Richmond 3,2025-12-31,0.0,0.0,0.0,,0.0,observed,,United States,144.0,174835.77564426477
+QTS Richmond 3,2026-02-13,67.0,48.0,58110.15664477008,,1.818336,observed,,United States,144.0,174835.77564426477
+QTS Richmond 3,2026-05-14,202.0,144.0,174835.77564426477,,5.455007999999999,observed,,United States,144.0,174835.77564426477
+QTS Richmond 3,2027-02-13,336.0,240.0,291056.08893380495,,9.09168,planned,,United States,144.0,174835.77564426477
+STACK Infrastructure NVA02,2019-10-19,0.0,0.0,0.0,,0.0,observed,,United States,85.0,61141.99090449722
+STACK Infrastructure NVA02,2024-10-01,118.0,85.0,61141.99090449722,,3.21997,observed,,United States,85.0,61141.99090449722
+STACK Infrastructure NVA02,2026-02-14,118.0,85.0,61141.99090449722,,3.21997,observed,,United States,85.0,61141.99090449722
+STACK Infrastructure NVA02,2028-01-01,487.0,348.0,250631.63213744317,,13.182935999999998,planned,,United States,85.0,61141.99090449722
+Southgate Melbourne,2022-12-26,0.0,0.0,0.0,,0.0,observed,Firmus,Australia,41.0,46488.12531581607
+Southgate Melbourne,2025-10-28,0.0,0.0,0.0,,0.0,observed,Firmus,Australia,41.0,46488.12531581607
+Southgate Melbourne,2026-05-11,0.0,0.0,0.0,,0.0,observed,Firmus,Australia,41.0,46488.12531581607
+Southgate Melbourne,2026-08-09,57.0,41.0,46488.12531581607,,1.553162,observed,Firmus,Australia,41.0,46488.12531581607
+Start Campus Sines Data Campus,2022-01-01,0.0,0.0,0.0,,0.0,observed,Nscale,Portugal,33.0,31834.259727134915
+Start Campus Sines Data Campus,2024-10-31,0.0,0.0,0.0,,0.0,observed,Nscale,Portugal,33.0,31834.259727134915
+Start Campus Sines Data Campus,2026-04-03,40.0,33.0,31834.259727134915,,1.2501060000000002,observed,Nscale,Portugal,33.0,31834.259727134915
+Start Campus Sines Data Campus,2026-08-16,40.0,33.0,31834.259727134915,,1.2501060000000002,observed,Nscale,Portugal,33.0,31834.259727134915
+Start Campus Sines Data Campus,2027-09-30,280.0,233.0,540677.109651339,,8.826506,planned,Nscale,Portugal,33.0,31834.259727134915
+Stream Phoenix,2022-10-30,0.0,0.0,0.0,0.0,0.0,observed,,United States,64.0,46134.4113188479
+Stream Phoenix,2026-01-31,0.0,0.0,0.0,0.0,0.0,observed,,United States,64.0,46134.4113188479
+Stream Phoenix,2026-05-01,77.0,64.0,46134.4113188479,0.0,2.424448,observed,,United States,64.0,46134.4113188479
+Stream Phoenix,2030-01-01,267.0,220.0,160181.91005558363,,8.33404,planned,,United States,64.0,46134.4113188479
+VNET Bayin Ulanqab,2024-03-25,0.0,0.0,0.0,,0.0,observed,ByteDance,China,221.0,107630.11622031328
+VNET Bayin Ulanqab,2025-02-05,0.0,0.0,0.0,,0.0,observed,ByteDance,China,221.0,107630.11622031328
+VNET Bayin Ulanqab,2025-07-01,43.0,38.0,18393.12784234462,,1.439516,observed,ByteDance,China,221.0,107630.11622031328
+VNET Bayin Ulanqab,2025-08-01,43.0,38.0,18393.12784234462,,1.439516,observed,ByteDance,China,221.0,107630.11622031328
+VNET Bayin Ulanqab,2025-11-01,194.0,171.0,82870.1364325417,,6.477822000000001,observed,ByteDance,China,221.0,107630.11622031328
+VNET Bayin Ulanqab,2025-12-01,252.0,221.0,107630.11622031328,,8.371922,observed,ByteDance,China,221.0,107630.11622031328
+VNET Bayin Ulanqab,2026-03-05,252.0,221.0,107630.11622031328,,8.371922,observed,ByteDance,China,221.0,107630.11622031328
+VNET Bayin Ulanqab,2026-05-06,252.0,221.0,107630.11622031328,,8.371922,observed,ByteDance,China,221.0,107630.11622031328
+VNET Bayin Ulanqab,2027-09-01,798.0,700.0,340576.0485093482,,26.5174,planned,ByteDance,China,221.0,107630.11622031328
+Vantage TX1,2023-12-15,0.0,0.0,0.0,,0.0,observed,,United States,32.0,38706.417382516425
+Vantage TX1,2026-02-15,44.8,32.0,38706.417382516425,,1.212224,observed,,United States,32.0,38706.417382516425
+Vantage TX1,2027-08-31,179.2,128.0,154623.54724608388,,4.848896,planned,,United States,32.0,38706.417382516425
+YTL Johor,2023-11-01,0.0,0.0,0.0,,0.0,observed,,Malaysia,113.0,153532.0869125821
+YTL Johor,2025-11-03,26.0,20.0,24194.037392622537,,0.75764,observed,,Malaysia,113.0,153532.0869125821
+YTL Johor,2026-03-14,138.0,100.0,138251.64224355735,,3.7882,observed,,Malaysia,113.0,153532.0869125821
+YTL Johor,2026-05-15,155.0,113.0,153532.0869125821,,4.280666,observed,,Malaysia,113.0,153532.0869125821
+YTL Johor,2026-07-13,155.0,113.0,153532.0869125821,,4.280666,observed,,Malaysia,113.0,153532.0869125821
+YTL Johor,2028-08-01,389.0,284.0,585421.9302678121,,10.758488,planned,,Malaysia,113.0,153532.0869125821
+xAI QTS Atlanta,2024-01-23,0.0,0.0,0.0,,0.0,observed,SpaceXAI,United States,17.32971,11470.43961596766
+xAI QTS Atlanta,2025-02-20,24.0,17.32971,11470.43961596766,,0.6564840742199999,observed,SpaceXAI,United States,17.32971,11470.43961596766
+xAI QTS Atlanta,2025-08-21,24.0,17.32971,11470.43961596766,,0.6564840742199999,observed,SpaceXAI,United States,17.32971,11470.43961596766
+xAI QTS Atlanta,2026-07-10,24.0,17.32971,11470.43961596766,,0.6564840742199999,observed,SpaceXAI,United States,17.32971,11470.43961596766
