@@ -2,15 +2,15 @@
 
 Data Literacy project, WiSe 2026/27, University of Tübingen
 
-**Group:** XX
+**Group:** 13
 **GitHub:** https://github.com/naromeroe/powering-ai-datacenters
 
-| Name | Student ID |
-|---|---|
-| Name 1 | ID |
-| Name 2 | ID |
-| Name 3 | ID |
-| Name 4 | ID |
+**Team members:**
+
+- Mansi Pachori
+- Norbert Romero
+- Ricada Kia Rutsche
+- Erik Lahuerta Artieda
 
 ## Motivation
 
