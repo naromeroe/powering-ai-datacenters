@@ -14,13 +14,11 @@ Data Literacy project, WiSe 2026/27, University of Tübingen
 
 ## Motivation
 
-Training and running large AI models needs very big data centers, and they use a lot of electricity and water. This is becoming a problem for power grids and for the communities around them. Most numbers in the news come from company announcements. Epoch AI collected data about the power capacity of single AI data centers over time, so we can measure the growth with real data and check if the plans of the companies fit with the growth we see until now.
+Training and running large AI models needs very big data centers, and they use a lot of electricity. This is becoming a problem for power grids and for the communities around them. Most numbers in the news come from company announcements. Epoch AI collected data about the power capacity of single AI data centers over time, so we can measure the growth with real data and check if the plans of the companies fit with the growth we see until now.
 
 ## Research questions
 
 **Main question:** How fast is the power demand of AI data centers growing, and what drives it (owner, country, compute capacity)?
-
-**Secondary question:** How much water do AI data centers use per MW of power, and how does it vary between sites?
 
 **Hypotheses:**
 
@@ -47,7 +45,7 @@ Some first observations:
 - 79 of the 101 data centers are in the US. The biggest owners are Google (20), Meta (18), CoreWeave (9) and Microsoft (7).
 - Every data center has between 3 and 14 observations, at irregular dates.
 - 102 observations have dates in the future, so they are **plans**, not real data.
-- Water use is only available for 26 data centers.
+- Water use is only available for 26 data centers. It has a lot of missing values.
 
 **Preprocessing** (`src/build_dataset.py`):
 
@@ -56,15 +54,14 @@ Some first observations:
 3. Mark every row as `observed` or `planned`
 4. Build a monthly series of total power: for each month we take the last known value of each data center and sum them
 
-## Methods (plan)
+## Methods (preliminary plan)
 
 1. **Exploratory analysis:** power over time (log scale), differences by owner and country, missing data
 2. **Growth rate:** log-linear regression of total power on time, ln(MW) = a + b·t, to get the yearly growth rate and the doubling time (ln 2 / b), with bootstrap confidence intervals
 3. **Projection:** fit the model only on observed data and compare the projection for 2027–2030 with the planned capacity. As a check, we fit the model until 2025 and test how well it predicts 2026
 4. **Drivers:** regression of power on H100 equivalents, and growth by owner and country
-5. **Water:** water use per MW for the 26 data centers with data (descriptive)
 
-**Alternatives:** We discussed time series models like ARIMA or exponential smoothing. They need a regular and long series, but our data per data center is short, the dates are irregular and some values are only plans. That is why we start with a simple growth model on the monthly total. If the total series is good enough, we will compare it with exponential smoothing. We also want to test a logistic (saturating) model instead of exponential growth.
+**Alternatives:** We discussed time series models like ARIMA or exponential smoothing. They need a regular and long series, but our data per data center is short, the dates are irregular and some values are only plans. That is why we start with a simple growth model on the monthly total.
 
 ## Limitations
 
@@ -72,7 +69,7 @@ Some first observations:
 - The values are estimations by Epoch, not measured consumption.
 - We have capacity (MW), not the real energy used (MWh).
 - Planned values can change or be cancelled. After 2028 the planned series is flat because only announced projects are included.
-- Water data only for 26 data centers, so results about water are uncertain.
+- Water data only for 26 data centers, so results about water are uncertain. We will use third-party sources to draw descriptive conclusions regarding water.
 
 ## Timeline
 
